@@ -56,10 +56,6 @@ The platform also includes user authentication and persistent, account-specific 
 - SQLite
 - Joblib
 
-## 📸 Application Screenshots
-
-Screenshots of the MLingo application are included below.
-
 ### 1. Homepage
 ![MLingo Homepage](screenshots/homepage.png)
 
